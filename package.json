@@ -19,6 +19,8 @@
       "smol-toml": "^1.9.1"
     },
     "minimatch": "^11.0.3",
+    "tar": "^8.0.5",
+    "ws": "^8.23.1",
     "sanity-plugin-media": {
       "zod": "^4.6.7",
       "@hookform/resolvers": "^5.2.2"
