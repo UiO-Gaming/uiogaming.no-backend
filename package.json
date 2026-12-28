@@ -1,7 +1,7 @@
 {
   "name": "uiogaming.no-backend",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "UiO Gaming Website Backend",
   "author": "Leander Furumo <leander@furumo.eu>",
   "dependencies": {
